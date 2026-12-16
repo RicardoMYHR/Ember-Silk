@@ -1,0 +1,178 @@
+{
+  "platform": "Unreal Engine 5.6 / NullRHI",
+  "mode": "Geometry Cache. Alembic validation + import + independent reload.",
+  "caches": {
+    "ES_Red": {
+      "fps": 24,
+      "frames": 76,
+      "tracks": 1,
+      "seconds": 3.125,
+      "peak_triangles": 176902,
+      "uv": true,
+      "unassigned_or_multiple_faces": 0,
+      "material_instances": {
+        "M_ES_00_Porcelain": "MI_ES_00_Porcelain",
+        "M_ES_01_Heat_Red": "MI_ES_01_Heat_Red",
+        "M_ES_02_Front_Red": "MI_ES_02_Front_Red",
+        "M_ES_03_Plate_Red": "MI_ES_03_Plate_Red",
+        "M_ES_04_Flake_Red": "MI_ES_04_Flake_Red",
+        "M_ES_05_Lining_Red": "MI_ES_05_Lining_Red",
+        "M_ES_06_Section_Red": "MI_ES_06_Section_Red",
+        "M_ES_07_Filament_Red": "MI_ES_07_Filament_Red",
+        "M_ES_08_Chip_Red": "MI_ES_08_Chip_Red",
+        "M_ES_09_Dust_Red": "MI_ES_09_Dust_Red",
+        "M_ES_10_Spark_Red": "MI_ES_10_Spark_Red"
+      },
+      "peak_triangles_per_section": {
+        "M_ES_00_Porcelain": 48800,
+        "M_ES_01_Heat_Red": 1622,
+        "M_ES_02_Front_Red": 11226,
+        "M_ES_03_Plate_Red": 24270,
+        "M_ES_04_Flake_Red": 6776,
+        "M_ES_05_Lining_Red": 49152,
+        "M_ES_06_Section_Red": 16952,
+        "M_ES_07_Filament_Red": 58006,
+        "M_ES_08_Chip_Red": 464,
+        "M_ES_09_Dust_Red": 3140,
+        "M_ES_10_Spark_Red": 760
+      },
+      "time_and_bounds_xyz_cm": [
+        [
+          0.0,
+          200.0,
+          200.0,
+          200.0
+        ],
+        [
+          0.75,
+          343.6537,
+          297.7749,
+          365.718
+        ],
+        [
+          1.2812,
+          396.4173,
+          370.384,
+          422.1973
+        ],
+        [
+          1.6875,
+          396.6904,
+          336.9121,
+          385.0982
+        ],
+        [
+          2.3125,
+          231.3232,
+          275.4621,
+          183.3867
+        ],
+        [
+          2.875,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "ES_Aurora": {
+      "fps": 24,
+      "frames": 40,
+      "tracks": 1,
+      "seconds": 1.625,
+      "peak_triangles": 138064,
+      "uv": true,
+      "unassigned_or_multiple_faces": 0,
+      "material_instances": {
+        "Aurora_cloth": "MI_ES_Aurora_cloth",
+        "Aurora_glow": "MI_ES_Aurora_glow",
+        "Aurora_gold": "MI_ES_Aurora_gold",
+        "Aurora_hair": "MI_ES_Aurora_hair",
+        "Aurora_ink": "MI_ES_Aurora_ink",
+        "Aurora_ivory": "MI_ES_Aurora_ivory",
+        "Aurora_leather": "MI_ES_Aurora_leather",
+        "Aurora_lock": "MI_ES_Aurora_lock",
+        "Aurora_porcelain": "MI_ES_Aurora_porcelain",
+        "Aurora_rose": "MI_ES_Aurora_rose",
+        "Aurora_shade": "MI_ES_Aurora_shade",
+        "Aurora_silk": "MI_ES_Aurora_silk",
+        "Aurora_skin": "MI_ES_Aurora_skin",
+        "Aurora_steel": "MI_ES_Aurora_steel",
+        "Aurora_white": "MI_ES_Aurora_white",
+        "M_ES_01_Heat_Red": "MI_ES_01_Heat_Red",
+        "M_ES_02_Front_Red": "MI_ES_02_Front_Red",
+        "M_ES_04_Flake_Red": "MI_ES_04_Flake_Red",
+        "M_ES_05_Lining_Red": "MI_ES_05_Lining_Red",
+        "M_ES_06_Section_Red": "MI_ES_06_Section_Red",
+        "M_ES_07_Filament_Red": "MI_ES_07_Filament_Red",
+        "M_ES_08_Chip_Red": "MI_ES_08_Chip_Red",
+        "M_ES_09_Dust_Red": "MI_ES_09_Dust_Red",
+        "M_ES_10_Spark_Red": "MI_ES_10_Spark_Red"
+      },
+      "peak_triangles_per_section": {
+        "Aurora_cloth": 1932,
+        "Aurora_glow": 2908,
+        "Aurora_gold": 5526,
+        "Aurora_hair": 2012,
+        "Aurora_ink": 4140,
+        "Aurora_ivory": 1440,
+        "Aurora_leather": 1316,
+        "Aurora_lock": 236,
+        "Aurora_porcelain": 424,
+        "Aurora_rose": 44,
+        "Aurora_shade": 848,
+        "Aurora_silk": 804,
+        "Aurora_skin": 980,
+        "Aurora_steel": 318,
+        "Aurora_white": 304,
+        "M_ES_01_Heat_Red": 2409,
+        "M_ES_02_Front_Red": 15646,
+        "M_ES_04_Flake_Red": 9758,
+        "M_ES_05_Lining_Red": 23232,
+        "M_ES_06_Section_Red": 16860,
+        "M_ES_07_Filament_Red": 59916,
+        "M_ES_08_Chip_Red": 584,
+        "M_ES_09_Dust_Red": 4600,
+        "M_ES_10_Spark_Red": 1000
+      },
+      "time_and_bounds_xyz_cm": [
+        [
+          0.0,
+          80.5544,
+          113.3741,
+          190.224
+        ],
+        [
+          0.39,
+          165.8412,
+          163.0886,
+          209.9698
+        ],
+        [
+          0.6663,
+          197.6826,
+          189.4237,
+          192.5723
+        ],
+        [
+          0.8775,
+          228.8708,
+          178.9917,
+          213.43
+        ],
+        [
+          1.2025,
+          186.6971,
+          143.9372,
+          210.3396
+        ],
+        [
+          1.495,
+          50.5643,
+          26.6766,
+          222.9239
+        ]
+      ]
+    }
+  }
+}
