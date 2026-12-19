@@ -4,6 +4,15 @@
 
 本协议是作者与你之间关于 Ember Silk（柔性剥离）Blender 插件及其随附源代码、安装包、节点组、预设、素材、文档和后续更新（以下统称“本插件”）的许可协议。下载、安装、使用或复制本插件的任何部分，即表示你已阅读、理解并同意受本协议约束；如不同意，请立即停止使用并删除全部副本。
 
+## 官方获取渠道
+
+本插件仅由作者在以下两处免费提供：
+
+1. 个人网站：https://monsterk-vfx.icu/
+2. GitHub 发布页：https://github.com/RicardoMYHR/Ember-Silk/releases
+
+除上述渠道以及作者书面授权的商业授权渠道外，通过其他任何渠道（包括但不限于网盘、群组、电商平台、付费下载站、二手交易等）获得、购买或分发的副本均未经作者授权，属于盗卖或未授权转载。请勿购买；因从非官方渠道购买或下载产生的损失由行为人自行承担，作者保留追究盗卖者和未授权分发者责任的权利。
+
 ## 1. 授权范围
 
 在遵守本协议全部条款的前提下，作者授予你一项有限的、非独占的、不可转让、不可再许可、可撤销的许可：
@@ -49,4 +58,4 @@
 
 **English summary (for convenience only; the Chinese text above prevails):**
 
-Ember Silk is licensed solely for personal, non-commercial study, research and testing. You may not use it commercially, resell, sublicense, paywall, publicly redistribute or repackage it, remove copyright/license notices, or misrepresent its authorship without the author's prior written permission. Any breach terminates the license automatically. For commercial licensing, contact the author via the Bilibili space or GitHub repository linked above.
+Ember Silk is licensed solely for personal, non-commercial study, research and testing. It is distributed free of charge by the author only via monsterk-vfx.icu and the GitHub Releases page (https://github.com/RicardoMYHR/Ember-Silk/releases); copies obtained through any other channel are unauthorised resales or reposts, so please do not pay for them. You may not use the plugin commercially, resell, sublicense, paywall, publicly redistribute or repackage it, remove copyright/license notices, or misrepresent its authorship without the author's prior written permission. Any breach terminates the license automatically. For commercial licensing, contact the author via the Bilibili space or GitHub repository linked above.
